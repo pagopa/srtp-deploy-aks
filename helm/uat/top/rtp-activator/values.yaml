@@ -48,7 +48,7 @@ microservice-chart:
     BASE_URL: "https://api-rtp.uat.cstar.pagopa.it/rtp/activation/activations/"
     SP_BASE_URL: "https://api-rtp.uat.cstar.pagopa.it/rtp/rtps/"
     EPC_MOCK_URL: "https://api-rtp.uat.cstar.pagopa.it/rtp/mock"
-    SERVICE_REGISTRY_BASE_URL: "https://api-rtp.uat.cstar.pagopa.it/rtp/service_providers"
+    SERVICE_REGISTRY_BASE_URL: "https://api-rtp.uat.cstar.pagopa.it/rtp/service-providers"
     MIL_AUTH_TOKEN_URL: "https://api-mcshared.uat.cstar.pagopa.it/auth-itn/realms/srtp/protocol/openid-connect/token"
     TAKEOVER_OTP_EXPIRATION: "PT2M"
     TAKEOVER_NOTIFICATION_MAX_CONNECTIONS: "500"
