@@ -17,7 +17,7 @@ microservice-chart:
 
   image:
     repository: ghcr.io/pagopa/rtp-registry
-    tag: v2.0.0
+    tag: v2.0.1
     pullPolicy: Always
 
   ingress:
