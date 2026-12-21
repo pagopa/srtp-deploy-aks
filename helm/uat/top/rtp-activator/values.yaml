@@ -21,23 +21,27 @@ microservice-chart:
 
   resources:
     requests:
-      cpu: "250m"
-      memory: "512Mi"
+      cpu: "500m"
+      memory: "1Gi"
     limits:
-      cpu: "250m"
-      memory: "512Mi"
+      cpu: "500m"
+      memory: "1Gi"
 
   autoscaling:
     enable: true
-    minReplica: 1
-    maxReplica: 2
-    pollingInterval: 10 # seconds
-    cooldownPeriod: 60 # seconds
+    minReplica: 4
+    maxReplica: 16
+    pollingInterval: 30 # seconds
+    cooldownPeriod: 300 # seconds
     triggers:
       - type: cpu
         metricType: Utilization
         metadata:
           value: "60"
+
+  podDisruptionBudget:
+    create: true
+    minAvailable: 2
 
   envConfig:
     JAVA_TOOL_OPTIONS: "-XX:-UseBASE64Intrinsics"
