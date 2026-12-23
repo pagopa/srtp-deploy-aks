@@ -13,7 +13,7 @@ microservice-chart:
 
   image:
     repository: ghcr.io/pagopa/rtp-activator
-    tag: snapshot-main
+    tag: snapshot-SRTP-2583-activator-monitoring
     pullPolicy: Always
 
 
@@ -42,6 +42,7 @@ microservice-chart:
 
   envConfig:
     JAVA_TOOL_OPTIONS: "-XX:-UseBASE64Intrinsics"
+    JFR_ENABLED: "true"
     MONGODB_RETRY_MAX_ATTEMPTS: "3"
     MONGODB_RETRY_INITIAL_BACKOFF: "PT0.2S"
     MONGODB_RETRY_MAX_BACKOFF: "PT2S"
