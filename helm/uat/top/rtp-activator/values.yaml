@@ -40,7 +40,7 @@ microservice-chart:
           value: "60"
 
   envConfig:
-    JAVA_TOOL_OPTIONS: "-XX:-UseBASE64Intrinsics"
+    JAVA_TOOL_OPTIONS: "-XX:-UseBASE64Intrinsics -XX:FlightRecorderOptions:stackdepth=256"
     JFR_MAX_AGE: "PT4H"
     JFR_MAX_SIZE: "500MB"
     JFR_DUMP_INTERVAL: "PT10M"
